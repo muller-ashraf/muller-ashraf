@@ -1,49 +1,75 @@
-<div align="center" width="50">
-  
-<h1 align="center">👋 Hi there, I'm <strong>Muller Ashraf</strong></h1>
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace"  width="40%"/><br> 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=220&section=header&text=Muller%20Ashraf&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer&descAlignY=58&descSize=22" alt="Header" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=13B9FD&center=true&vCenter=true&width=560&lines=Building+beautiful+cross-platform+mobile+apps;Passionate+about+clean+code+%26+architecture;Turning+ideas+into+smooth+user+experiences" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://t.me/mullerashraf"><img src="https://img.shields.io/badge/Telegram-Contact_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://wa.me/201271100494"><img src="https://img.shields.io/badge/WhatsApp-Chat_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<img src="https://komarev.com/ghpvc/?username=MullerAshraf&style=for-the-badge&color=02569B&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
+---
 
-<h3 align="center">💙 Flutter Developer | Passionate about Mobile Apps & Clean Code</h3>
+## 👨‍💻 About Me
+
+I'm a **Flutter developer** focused on building fast, elegant, and maintainable mobile applications.
+I care about clean architecture, readable code, and polished user interfaces.
+
+| | |
+|---|---|
+| 🔭 **Currently working on** | Cross-platform mobile apps |
+| 🎯 **Focus** | Clean code · Performance · Great UX |
+| 📫 **Reach me** | [Telegram](https://t.me/mullerashraf) · [WhatsApp](https://wa.me/201271100494) |
+| 📞 **Phone** | [+20 127 110 0494](tel:+201271100494) |
 
 ---
 
+## 🛠️ Tech Stack
 
+**Languages**
 
-![Profile Views](https://komarev.com/ghpvc/?username=MullerAshraf&style=flat&color=orange&label=PROFILE+VIEWS)
+<p>
+  <img src="https://skillicons.dev/icons?i=dart,python,cpp,c,java,js&theme=dark" alt="Languages"/>
+</p>
 
-[![telegram badge](https://img.shields.io/badge/Muller-grey?style=flat&logo=telegram)](https://t.me/mullerashraf)
+**Frameworks & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,firebase,supabase&theme=dark" alt="Frameworks and Databases"/>
+</p>
+
+**Web Basics**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,json&theme=dark" alt="Web"/>
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,xcode,git,github,figma,postman&theme=dark" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=apple,linux,windows&theme=dark" alt="Platforms"/>
+</p>
+
 
 ---
 
-### 🚀 Tools & Technologies I Use
+## 💬 Let's Connect
 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![Json](https://img.shields.io/badge/json-5E5C5C?style=flat&logo=json&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=flat&logo=firebase&logoColor=black)
-![VSCode](https://img.shields.io/badge/VS_Code-0078D4?style=flat&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+<div align="center">
 
-```dart
-// tools_I_use organized
-class About extends Me { 
-  const myTools = {  
-    "ProgramingLanguages" : { "Dart", "Python", "C++", "JavaScript", "Java", "C" },
-    "OtherLanguages" : { "JSON", "HTML", "CSS" },
-    "Database" : { "Firebase", "SQLite" },
-    "Editors" : { "VSCode", "Xcode" },
-    "Platforms" : { "macOS", "Linux", "Windows" },
-    "OtherTools" : { "Git", "Figma" }
-  };
-}
+<a href="https://t.me/mullerashraf"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://wa.me/201271100494"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="tel:+201271100494"><img src="https://img.shields.io/badge/Phone-+20_127_110_0494-02569B?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
+
+*Open to collaboration and interesting Flutter projects.*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13B9FD,100:02569B&height=120&section=footer" alt="Footer" width="100%"/>
